@@ -1,0 +1,38 @@
+# --- Terraform local state and cache ---
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# --- Variable files that may contain secrets ---
+*.tfvars
+*.tfvars.json
+
+# --- Override files ---
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# --- CLI config ---
+.terraformrc
+terraform.rc
+
+# --- SSH keys and credentials ---
+key-pair
+key-pair.pub
+*.pem
+*.ppk
+*.key
+.aws/
+.env
+
+# --- Editor / OS files ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# NOTE: .terraform.lock.hcl is intentionally NOT ignored.
+# Commit it so provider versions stay reproducible.
